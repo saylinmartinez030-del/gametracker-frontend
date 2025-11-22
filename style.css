@@ -529,3 +529,65 @@ color: #0f0c0c;
   width: 100%;
 border-radius: .5rem;
 }
+
+.content-card-game{
+  display: grid;
+  justify-items: center;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: repeat(4, min-content);
+  row-gap: 1rem;
+}
+
+.stars{
+  grid-row: 1/2;
+  grid-column: 1/-1;
+}
+.stars i{
+  font-size: 1.6rem;
+  color: var(--color-primary);
+}
+
+.content-card-game h3{
+  grid-row: 2/3;
+  grid-column: 1/-1;
+  font-weight: 400;
+  font-size: 1.6rem;
+  margin-bottom: 1rem;
+  cursor: pointer;
+}
+
+.content-card-game h3:hover{
+  color: var(--color-primary);
+}
+.add-comments{
+  border: 2px;
+  padding: 1rem;
+border-radius: 50%;
+cursor: pointer;
+transition: all 0.4s;
+background-color: var(--color-main);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.add-comments:hover{
+  background-color: var(--color-primary);
+}
+.add-comments i{
+  font-size: 1.6rem;
+  color: var(--color-primary);
+}
+.add-comments:hover i{
+  color: #ffffff;
+}
+.content-card-game .comments{
+font-size: 1.7rem;
+font-weight: 600;
+}
+.content-card-game .comments span{
+  font-size: 1.5rem;
+  font-weight: 400;
+  text-decoration: line-through;
+  color: var(--color-navbar-text);
+  margin-left: 5rem;
+}
